@@ -1,0 +1,55 @@
+<% layout('/layouts/boilerplate') %>
+
+<h1 class="mb-4"><br>
+
+Category:
+<%= category %><br><br>
+
+</h1>
+
+<div class="row">
+
+<% posts.forEach(post => { %>
+
+<div class="col-md-4 mb-4">
+
+<div class="card shadow-sm h-100">
+
+<div class="card-body">
+
+<h4>
+<%= post.title %>
+</h4>
+
+<p>
+
+By
+<%= post.author.username %>
+
+</p>
+
+<p>
+
+Likes:
+<%= post.likes.length %>
+
+</p>
+
+<a
+href="/blogs/<%= post._id %>"
+class="btn btn-primary"
+>
+
+Read More
+
+</a>
+
+</div>
+
+</div>
+
+</div>
+
+<% }) %>
+
+</div>

@@ -1,0 +1,55 @@
+<% layout('/layouts/boilerplate') %>
+
+<div class="container py-5">
+  <div class="row justify-content-center">
+
+    <div class="col-md-6">
+
+      <div class="card shadow border-0">
+
+        <div class="card-body p-4">
+
+          <h2 class="text-center mb-4">
+            Verify OTP
+          </h2>
+
+          <form action="/verify-otp" method="POST">
+
+            <input
+              type="hidden"
+              name="email"
+              value="<%= email %>">
+
+            <div class="mb-3">
+
+              <label class="form-label">
+                OTP Code
+              </label>
+
+              <input
+                type="text"
+                name="otp"
+                maxlength="6"
+                class="form-control text-center"
+                required>
+
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-success w-100">
+
+              Verify OTP
+
+            </button>
+
+          </form>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>

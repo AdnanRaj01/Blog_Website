@@ -1,0 +1,41 @@
+<% layout('/layouts/boilerplate') %>
+
+<div class="container py-5">
+
+  <div class="row justify-content-center">
+
+    <div class="col-md-6">
+
+      <div class="card shadow border-0">
+
+        <div class="card-body text-center p-5">
+
+          <div
+            class="spinner-border text-success"
+            style="width:4rem;height:4rem;"
+            role="status">
+          </div>
+
+          <h2 class="mt-4">
+            Login Successful
+          </h2>
+
+          <p class="text-muted">
+            Redirecting to dashboard...
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+<script>
+setTimeout(() => {
+  window.location.href = "/blogs";
+}, 3000);
+</script>

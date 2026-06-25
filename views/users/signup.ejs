@@ -1,0 +1,75 @@
+<% layout('/layouts/boilerplate') %>
+
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+
+      <div class="card shadow border-0">
+        <div class="card-body p-4">
+
+          <h2 class="text-center mb-4">Create Account</h2>
+
+          <form action="/signup" method="POST">
+
+            <div class="mb-3">
+              <label class="form-label">Username</label>
+              <input
+                type="text"
+                name="username"
+                class="form-control"
+                required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input
+                type="email"
+                name="email"
+                class="form-control"
+                placeholder="example@gmail.com"
+                pattern=".+@gmail\.com"
+                required>
+            </div>
+
+            <div class="mb-3">
+              <label class="form-label">Password</label>
+
+              <div class="input-group">
+                <input
+                  type="password"
+                  name="password"
+                  id="password"
+                  class="form-control"
+                 pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&]).{8,}$"
+                  title="Password must contain uppercase, lowercase, number, special character and minimum 8 characters"
+                  required>
+
+                <button
+                  type="button"
+                  class="btn btn-outline-secondary togglePassword">
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary w-100">
+              Signup
+            </button>
+
+          </form>
+
+          <div class="text-center mt-3">
+            Already have an account?
+            <a href="/login">Login</a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<script src="/auth.js"></script>

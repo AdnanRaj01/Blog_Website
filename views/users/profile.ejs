@@ -1,0 +1,77 @@
+<% layout('/layouts/boilerplate') %>
+
+<div class="container mt-5">
+
+    <div class="card shadow-lg">
+
+        <div class="card-body text-center">
+
+            <h1 class="mb-3">
+                My Profile
+            </h1>
+
+            <hr>
+
+            <h4>
+                Username:
+                <%= user.username %>
+            </h4>
+
+            <h5>
+                Email:
+                <%= user.email %>
+            </h5>
+
+            <hr>
+
+            <div class="row text-center">
+
+                <div class="col-md-4">
+
+                    <div class="card p-3 shadow-sm">
+
+                        <h2>
+                            <%= totalPosts %>
+                        </h2>
+
+                        <p>Total Posts</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card p-3 shadow-sm">
+
+                        <h2>
+                            <%= totalLikes %>
+                        </h2>
+
+                        <p>Total Likes</p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card p-3 shadow-sm">
+
+                        <h2>
+                            <%= totalComments %>
+                        </h2>
+
+                        <p>Total Comments</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>

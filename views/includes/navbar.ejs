@@ -1,0 +1,141 @@
+<nav class="navbar navbar-expand-md navbar-light bg-light border-bottom sticky-top shadow-sm">
+  <div class="container-fluid">
+
+    <a class="navbar-brand fw-bold" href="/blogs">
+      <i class="fa-regular fa-clipboard"></i> Blog App
+    </a>
+
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNavAltMarkup"
+      aria-controls="navbarNavAltMarkup"
+      aria-expanded="false"
+      aria-label="Toggle navigation"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+
+      <!-- Left Menu -->
+      <div class="navbar-nav">
+
+        <a class="nav-link active" href="/blogs">
+          Home
+        </a>
+
+        <a class="nav-link" href="/blogs/new">
+          Create Blog
+        </a>
+
+        <a class="nav-link" href="/my-blogs">
+          My Blogs
+        </a>
+
+        <a class="nav-link" href="/profile">
+          My Profile
+        </a>
+
+        <!-- Categories Dropdown -->
+
+        <li class="nav-item dropdown list-unstyled">
+
+          <a
+            class="nav-link dropdown-toggle"
+            href="#"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+          >
+            Categories
+          </a>
+
+          <ul class="dropdown-menu">
+
+            <li>
+              <a
+                class="dropdown-item"
+                href="/blogs/category/Technology"
+              >
+                Technology
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="dropdown-item"
+                href="/blogs/category/Business"
+              >
+                Business
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="dropdown-item"
+                href="/blogs/category/Education"
+              >
+                Education
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="dropdown-item"
+                href="/blogs/category/Sports"
+              >
+                Sports
+              </a>
+            </li>
+
+            <li>
+              <a
+                class="dropdown-item"
+                href="/blogs/category/Other"
+              >
+                Other
+              </a>
+            </li>
+
+          </ul>
+
+        </li>
+
+      </div>
+
+      <!-- Right Menu -->
+
+      <div class="navbar-nav ms-auto">
+
+        <% if(!currentUser) { %>
+
+          <a class="nav-link" href="/signup">
+            <b>Sign Up</b>
+          </a>
+
+          <a class="nav-link" href="/login">
+            <b>Log In</b>
+          </a>
+
+        <% } %>
+
+        <% if(currentUser) { %>
+
+          <span class="nav-link text-primary fw-bold">
+            <%= currentUser.username %>
+          </span>
+
+          <a class="nav-link text-danger" href="/logout">
+            <b>Log Out</b>
+          </a>
+
+        <% } %>
+
+      </div>
+
+    </div>
+
+  </div>
+</nav>
